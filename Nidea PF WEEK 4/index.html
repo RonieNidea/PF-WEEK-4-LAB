@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Task Manager</h1>
+        <input type="text" id="taskInput" placeholder="Enter a new task...">
+        <button id="addTaskButton">Add Task</button>
+
+        <div id="taskFilter">
+            <select id="filterTasks">
+                <option value="all">All</option>
+                <option value="completed">Completed</option>
+                <option value="pending">Pending</option>
+            </select>
+        </div>
+
+        <p id="taskCounter">Total Tasks: 0 | Completed: 0 | Pending: 0</p>
+
+        <ul id="taskList"></ul>
+        <p id="emptyStateMessage" class="empty-state">No tasks available</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
